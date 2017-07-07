@@ -9,4 +9,14 @@ Weekly research meetings are on Friday at 2pm.
 
 ## July 14
 
-- items... 
+- Complete lit mining and come up with sampling strategy
+- Refine OGD definition and usage types
+- Work on lit review
+
+## July 21
+- Discuss lit review
+- Set up and test instruments
+- refine instruments
+
+## July 28
+- Recruit survey participants
