@@ -1,1 +1,3 @@
-Coming soon
+Open Government Data - Open Government Data is a subset of Open Data, and is simply government-related data that is made open to the public [35]. Government data might contain multiple datasets, including budget and spending, population, census, geographical, parliament minutes, etc. It also includes data that is indirectly‘owned’ by public administrations (e.g. through subsidiaries or agencies), such as data related to climate/pollution, public transportation, congestion/trafﬁc, child care/education. Several countries have already demonstrated their commitment to opening government data by joining the Open Government Partnership (OGP). 
+
+--- Attard, J., Orlandi, F., Scerri, S., & Auer, S. (2015). A systematic review of open government data initiatives. Government Information Quarterly, 32(4), 399–418.
