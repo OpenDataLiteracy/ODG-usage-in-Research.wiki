@@ -37,4 +37,9 @@ Exclusion Criteria:
 
 
 ## initial samples coding ##
-50 samples: https://www.zotero.org/groups/592766/odl-uw/items/collectionKey/MFKR74NE   
+50 samples in Zotero: https://www.zotero.org/groups/592766/odl-uw/items/collectionKey/MFKR74NE   
+Annie's annotation of the 50 samples: https://docs.google.com/spreadsheets/d/1GyfNDcQYouxrhzYGm_J2SOe5Jfgd_HMpPg83PE49Un4/edit#gid=673476622  
+
+Nic and Annie determine:
+- whether an article should be included in our analysis according to Inclusion/Exclusion criteria
+- what purposes OGD serve in a research paper
