@@ -33,3 +33,7 @@ Exclusion Criteria:
 - Data platforms, data infrastructures, and open data as governance initiative cannot be the focus of study 
 - Pre 2009
 - Review articles which summarize open data 
+
+
+## initial samples coding ##
+50 samples: https://www.zotero.org/groups/592766/odl-uw/items/collectionKey/MFKR74NE   
