@@ -1,5 +1,6 @@
 July 19 - July 21, 2017
-Initial retrieval
+
+## Initial retrieval ##
 
 - ACM : 823
 - IEEE: 1164
@@ -15,7 +16,7 @@ Search terms:
 - list of US local government portals, https://github.com/sunlightpolicy/opendata/blob/master/USlocalopendataportals.csv  
 
 
-Selection:
+## Selection ##
 - remove non-research items
 - remove non-full-text access articles.
 
