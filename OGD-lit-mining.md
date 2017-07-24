@@ -1,6 +1,7 @@
-July 19 - July 21, 2017
+
 
 ## Initial retrieval ##
+Time : July 19 - July 21, 2017
 
 - ACM : 823
 - IEEE: 1164
@@ -25,7 +26,7 @@ Inclusion Criteria:
 - Data must be used - and not simply mentioned
 - Data source has to be an object of study
 
--	Only US data portals, no uk
+-	Only US data portals, no uk ???
 -	Only articles, no chapters or books
 -	Only English
 -	Only full-text accessible
