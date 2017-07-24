@@ -20,9 +20,9 @@ Selection:
 - remove non-full-text access articles.
 
 Inclusion Criteria:
-•	2009 - Forward
-•	Data must be used - and not simply mentioned
-•	Data source has to be an object of study
+- 2009 - Forward
+- Data must be used - and not simply mentioned
+- Data source has to be an object of study
 
 -	Only US data portals, no uk
 -	Only articles, no chapters or books
@@ -30,6 +30,6 @@ Inclusion Criteria:
 -	Only full-text accessible
 
 Exclusion Criteria:
-•	Data platforms, data infrastructures, and open data as governance initiative cannot be the focus of study 
-•	Pre 2009
-•	Review articles which summarize open data 
+- Data platforms, data infrastructures, and open data as governance initiative cannot be the focus of study 
+- Pre 2009
+- Review articles which summarize open data 
