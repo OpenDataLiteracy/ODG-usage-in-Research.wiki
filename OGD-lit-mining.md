@@ -13,13 +13,9 @@ After removing duplicates and retaining only journal/conferences articles:
 
 Search terms:
 
-
-- ( ALL ( "city data"  OR  "civic data"  OR  "government data"  OR  "city open data"  OR  "government open data" )  AND NOT  SRCTITLE ( government )  AND NOT  TITLE-ABS-KEY ( government )  AND NOT  SRCTITLE ( governance ) )  AND  PUBYEAR  >  2008  AND  ( LIMIT-TO ( DOCTYPE ,  "ar " )  OR  LIMIT-TO ( DOCTYPE ,  "cp " ) )  AND  ( LIMIT-TO ( LANGUAGE ,  "English " ) ) 
-- "data.gov"
-- list of US local government portals, https://github.com/sunlightpolicy/opendata/blob/master/USlocalopendataportals.csv  
-
-
 - list of open data portals on data.gov  https://www.data.gov/open-gov/   
+
+for example: "data.seattle.gov" in full text (or all fields including references if fulltext search not available)
 
 
 ## Selection ##
