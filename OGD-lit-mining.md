@@ -37,6 +37,8 @@ Exclusion Criteria:
 - Review articles which summarize open data 
 
 
+Question: Does Census data count as open government data? What about data gathered or available from national research laboratories? 
+
 ## initial samples coding ##
 50 samples in Zotero: https://www.zotero.org/groups/592766/odl-uw/items/collectionKey/MFKR74NE   
 Annie's annotation of the 50 samples: https://docs.google.com/spreadsheets/d/1GyfNDcQYouxrhzYGm_J2SOe5Jfgd_HMpPg83PE49Un4/edit#gid=673476622  
