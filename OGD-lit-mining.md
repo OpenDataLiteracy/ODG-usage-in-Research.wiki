@@ -11,7 +11,7 @@ Time : July 19 - July 21, 2017
 After removing duplicates and retaining only journal/conferences articles: 
 
 
-Search terms:
+**Search terms:**
 
 - list of open data portals on data.gov  https://www.data.gov/open-gov/   
 
