@@ -27,7 +27,7 @@ Inclusion Criteria:
 - Data source has to be an object of study
 
 -	Only US data portals, no uk ???
--	Only articles, no chapters or books
+-	Only peer-reviewed articles, no chapters or books
 -	Only English
 -	Only full-text accessible
 
