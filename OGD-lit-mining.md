@@ -38,16 +38,13 @@ for example: "data.seattle.gov" in full text (or all fields including references
 Inclusion Criteria:
 - 2009 - Forward
 - Data must be used - and not simply mentioned
-- Data source has to be an object of study
-- Only peer-reviewed articles, no chapters or books
+- Only peer-reviewed articles, no abstracts, chapters or books 
 - Only English
-- Only full-text accessible
+- Only full-text accessible (qualification on this)
 
 Exclusion Criteria:
-- Data platforms, data infrastructures, and open data as governance initiative cannot be the focus of study 
+- Articles describing the importance of open data, or reviewing open data policies (and do not actually analyze data)  
 - Pre 2009
-- Review articles which summarize open data 
-
 
 Question: Does Census data count as open government data? What about data gathered or available from national research laboratories? 
 - retain for now
