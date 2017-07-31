@@ -47,14 +47,15 @@ Question: Does Census data count as open government data? What about data gather
 - retain for now
 
 ## Timeline ##
-- retrieve materials and remove duplicates
-- Nic and Annie examine 50 samples
-- Finalize a set of papers to be analyzed
-- descriptive analysis (year, subjects, trends)
-- classification of utilization
-- classification of types/sources of OGD used.
+- retrieve materials and remove duplicates  (August, 4th)
+- Nic and Annie examine 50 samples (August, 4th)
+- Finalize a set of papers to be analyzed  (August 11th)
+- descriptive analysis (year, subjects, trends) (August 18th)
+- Nic and Annie examine a sample of papers to determining their classification (August 18th)
+- classification of utilization (August 25th)
+- classification of types/sources of OGD used. (August 25th)
 - select typical use cases
-- estimate impact via paper citation/journal IF.
+- estimate impact via paper citation/journal IF. (September 22)
 
 ## initial samples coding ##
 50 samples in Zotero: https://www.zotero.org/groups/592766/odl-uw/items/collectionKey/MFKR74NE   
