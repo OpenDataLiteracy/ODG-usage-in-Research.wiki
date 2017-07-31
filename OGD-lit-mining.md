@@ -1,8 +1,14 @@
 ## Research Questions ##
 
+- What fields of academic research are using OGD?
+- What types of OGD do researchers use? 
+- What purposes do OGD serve in academic research?/ What are researchers’ intentions to use OGD in their research?
+- How much impact OGD has made through advancing academic research?
 
-## Initial retrieval ##
-Time : July 19 - July 21, 2017
+## Goal ##
+The goal of lit review is to understand how OGD is being used in academic research and what is the impact of utilization of OGD in research. 
+
+## Sources ##
 
 - ACM : 
 - IEEE: 
@@ -27,8 +33,6 @@ Inclusion Criteria:
 - 2009 - Forward
 - Data must be used - and not simply mentioned
 - Data source has to be an object of study
-
-
 - Only peer-reviewed articles, no chapters or books
 - Only English
 - Only full-text accessible
@@ -41,6 +45,16 @@ Exclusion Criteria:
 
 Question: Does Census data count as open government data? What about data gathered or available from national research laboratories? 
 - retain for now
+
+## Timeline ##
+- retrieve materials and remove duplicates
+- Nic and Annie examine 50 samples
+- Finalize a set of papers to be analyzed
+- descriptive analysis (year, subjects, trends)
+- classification of utilization
+- classification of types/sources of OGD used.
+- select typical use cases
+- estimate impact via paper citation/journal IF.
 
 ## initial samples coding ##
 50 samples in Zotero: https://www.zotero.org/groups/592766/odl-uw/items/collectionKey/MFKR74NE   
