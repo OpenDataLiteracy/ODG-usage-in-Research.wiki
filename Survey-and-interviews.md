@@ -1,5 +1,5 @@
-## goal of the survey ##
-The aims of the survey is to examine how OGD is being used and what are the ways to promote its use in academic research. 
+## goal of the survey and interview study ##
+The aims of the survey/interview is to examine how OGD is being used and what are the ways to promote its use in academic research. 
 
 ## research questions ##
 
