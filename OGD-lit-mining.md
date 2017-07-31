@@ -2,11 +2,17 @@
 
 - What fields of academic research are using OGD?
 - What types of OGD do researchers use? 
+- - Describe: Does this mean the resolution of data, the format of the data, the municipal level of the data...?
 - What purposes do OGD serve in academic research?/ What are researchers’ intentions to use OGD in their research?
-- How much impact OGD has made through advancing academic research?
+- - Types of utilization: Source data, data for evaluating results, inputs / outputs, ground truthing?
+- How much impact has OGD made through advancing academic research?
+- - Citation counts - justify the use of citation counts as a proximate measure of impact. 
+
 
 ## Goal ##
 The goal of lit review is to understand how OGD is being used in academic research and what is the impact of utilization of OGD in research. 
+
+I suggest something like: To better understand the transfer of open government data initatives to academic research and development activities. 
 
 ## Sources ##
 
