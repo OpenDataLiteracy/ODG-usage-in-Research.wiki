@@ -6,8 +6,8 @@
 
 ## Use types ##
 
-**- OGD as the main data source for new analysis**
-**- OGD as the ancillary data source for new analysis (e.g., as base map)**
+#### OGD as the main data source for new analysis ####
+#### OGD as the ancillary data source for new analysis (e.g., as base map) ####
 
 eg1:
 
@@ -17,7 +17,7 @@ Caiati, V., Bedogni, L., Bononi, L., Ferrero, F., Fiore, M., & Vesco, A. (2016).
 
 `cited data portal:  http://dati.comune.bologna.it/ `  
 
-**- used for result evaluation (e.g., as ground truth)**
+#### used for result evaluation (e.g., as ground truth) ####
 
 e.g.1:
 
@@ -27,11 +27,11 @@ Chirigati, F., Doraiswamy, H., Damoulas, T., & Freire, J. (2016). Data Polygamy:
 
 `cited: NYC Open Data. https: // nycopendata.socrata.com.`
 
-**- used to demonstrate the effectiveness of a proposed new method (e.g., a new visualization method). **
-**- Providing innovative services or platforms based on OGD (e.g., an application that aggregates all air pollution information)**
-**- Providing study background (e.g., supporting a claim made in Introduction part, or describing the study area)**
+#### used to demonstrate the effectiveness of a proposed new method (e.g., a new visualization method). ####
+#### Providing innovative services or platforms based on OGD (e.g., an application that aggregates all air pollution information) ####
+#### Providing study background (e.g., supporting a claim made in Introduction part, or describing the study area) ####
 
-**- Creating a composite data sets. **
+#### Creating a composite data sets. ####
 
 ### notes ###
 - distinction between main data source and ancillary data source is whether the data source ???
