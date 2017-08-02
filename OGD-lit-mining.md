@@ -72,7 +72,7 @@ Question: Does Census data count as open government data? What about data gather
 
 ## initial samples coding ##
 
-Annie's annotation of the 50 samples: 
+Annie's annotation of the 50 samples: https://docs.google.com/a/uw.edu/spreadsheets/d/1DrfMxdu4L1FjeGx9T7e3JMDp5APZ52lj40awMphG4iU/edit?usp=sharing   
 
 
 Nic and Annie determine in this round:
