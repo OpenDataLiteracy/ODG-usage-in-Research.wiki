@@ -11,3 +11,5 @@
 - used for result evaluation (e.g., as ground truth)
 - used to demonstrate the effectiveness of a proposed new method (e.g., a new visualization method). 
 - Providing innovative services or platforms based on OGD (e.g., an application that aggregates all air pollution information)
+- Providing study background (e.g., supporting a claim made in Introduction part, or describing the study area)
+- Creating a composite data sets. 
