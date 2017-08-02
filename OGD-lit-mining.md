@@ -42,6 +42,8 @@ and refined by Content Type: Conference Publications Journals & Magazines Early 
 
 Year: 2009-2018 
 
+notes: when retrieving 'data.gov' in Scopus, additional conditions used: excluded papers which has 'open government data' in title/keywords/abstract. Otherwise, there are way too many results...
+
 
 ## Selection ##
 
