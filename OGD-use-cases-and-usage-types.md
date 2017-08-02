@@ -15,9 +15,9 @@ Galbrun, E., Pelechrinis, K., & Terzi, E. (2016). Urban navigation beyond shorte
 
 > Speciﬁcally, using crime data from Chicago and Philadelphia we develop a risk model for their street urban network, which allows us to estimate the relative probability of a crime on any road segment.
 
-`cited:  
-- Crimes Chicago—Data Portal: 〈https://data.cityofchicago.org/public-safety/crimes-2001-to-present/ijzp-q8t2〉.
--  Crimes Philadelphia—Open Data: 〈http://www.opendataphilly.org/opendata/resource/215/philadelphia-police-part-one-crime-
+`cited:`  
+`- Crimes Chicago—Data Portal: 〈https://data.cityofchicago.org/public-safety/crimes-2001-to-present/ijzp-q8t2〉.`
+`-  Crimes Philadelphia—Open Data: 〈http://www.opendataphilly.org/opendata/resource/215/philadelphia-police-part-one-crime-
 incidents〉.`
 
 
