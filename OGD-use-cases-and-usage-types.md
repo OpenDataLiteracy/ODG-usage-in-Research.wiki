@@ -18,3 +18,4 @@
 ### notes ###
 - distinction between main data source and ancillary data source is whether the data source ???
 - distinction between ancillary data source and study background is whether the data was used in main analysis.
+- a papar may use multiple sources of OGD and use OGD for multiple purposes. 
