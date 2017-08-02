@@ -20,6 +20,7 @@ I suggest something like: To better understand the transfer of open government d
 - Scopus: 1997
 - Springer: 226
 
+
 After removing duplicates and retaining only journal/conferences articles: 2377
 
 
@@ -70,11 +71,11 @@ Question: Does Census data count as open government data? What about data gather
 - estimate impact via paper citation/journal IF. (September 22)
 
 ## initial samples coding ##
-50 samples in Zotero: 
+
 Annie's annotation of the 50 samples: 
 
 
-Nic and Annie determine:
+Nic and Annie determine in this round:
 - whether an article should be included in our analysis according to Inclusion/Exclusion criteria
 - what purposes OGD serve in a research paper
 
