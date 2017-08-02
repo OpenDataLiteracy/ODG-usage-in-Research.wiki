@@ -61,8 +61,8 @@ Miranda, F., Doraiswamy, H., Lage, M., Zhao, K., Gonçalves, B., Wilson, L., …
 
 > Technological innovations have enabled the automatic collection of a diverse set of data about our daily lives both as individuals and as a society. As a consequence, cities are not only collecting, but also making unique data sets available through open data portals and live feeds [21, 30, 42]. 
 
-`cited:  Open Government. https://www.data.gov/open-gov/.`
+`in Introduction, cited:  Open Government. https://www.data.gov/open-gov/.`
 
 > Our current implementation assumes that the data set consists of a set of points each consisting of spatial and temporal attributes. We would like to note that this is a indeed the most common format for spatio-temporal urban data sets. For example, NYC alone has released over 1300 data sets of which several datasets have spatio-temporal attributes in the above format [6]. Publicly available geo-tagged social media data sets also follow this format. Thus, any of these data sets can be used with our current implementation as is. Other spatio-temporal data sets from NYC open data provide data corresponding to pre-deﬁned partitions of the city such as neighborhoods and zip-codes. 
 
-`implicitly cited NYC open data`
+`in Future work, implicitly cited NYC open data`
