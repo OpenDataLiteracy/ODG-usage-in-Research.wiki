@@ -37,9 +37,7 @@ ALL ( "odaa.dk"  OR  "open.alabama.gov"  OR  "data.alberta.ca"  OR  "cabq.gov/ab
 **in IEEE:**
 
 ("odaa.dk" OR "open.alabama.gov" OR "data.alberta.ca" OR "cabq.gov/abq-data" OR "alkmaar.nl/opendat" OR "datacatalogs.org/catalog/allerdal" OR "os.amsterdam.nl" OR "data.angers.fr" OR "a2gov.org/data" OR "opendata.antwerpen.be") 
-
 and refined by Content Type: Conference Publications Journals & Magazines Early Access Articles   
-
 Year: 2009-2018 
 
 notes: when retrieving 'data.gov' in Scopus, additional conditions used: excluded papers which has 'open government data' in title/keywords/abstract. Otherwise, there are way too many results...
