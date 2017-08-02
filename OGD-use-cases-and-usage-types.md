@@ -51,3 +51,18 @@ Chirigati, F., Doraiswamy, H., Damoulas, T., & Freire, J. (2016). Data Polygamy:
 - distinction between main data source and ancillary data source is whether the data source ???
 - distinction between ancillary data source and study background is whether the data was used in main analysis.
 - a papar may use multiple sources of OGD and use OGD for multiple purposes. 
+
+## potential use of OGD in research ##
+
+Some papers may mention OGD or information about OGD in their Introduction or Future work part but did not actually use them. 
+For example:
+
+Miranda, F., Doraiswamy, H., Lage, M., Zhao, K., Gonçalves, B., Wilson, L., … Silva, C. T. (2017). Urban Pulse: Capturing the Rhythm of Cities. IEEE Transactions on Visualization and Computer Graphics, 23(1), 791–800. https://doi.org/10.1109/TVCG.2016.2598585
+
+> Technological innovations have enabled the automatic collection of a diverse set of data about our daily lives both as individuals and as a society. As a consequence, cities are not only collecting, but also making unique data sets available through open data portals and live feeds [21, 30, 42]. 
+
+`cited:  Open Government. https://www.data.gov/open-gov/.`
+
+> Our current implementation assumes that the data set consists of a set of points each consisting of spatial and temporal attributes. We would like to note that this is a indeed the most common format for spatio-temporal urban data sets. For example, NYC alone has released over 1300 data sets of which several datasets have spatio-temporal attributes in the above format [6]. Publicly available geo-tagged social media data sets also follow this format. Thus, any of these data sets can be used with our current implementation as is. Other spatio-temporal data sets from NYC open data provide data corresponding to pre-deﬁned partitions of the city such as neighborhoods and zip-codes. 
+
+`implicitly cited NYC open data`
