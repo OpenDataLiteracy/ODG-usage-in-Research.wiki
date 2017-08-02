@@ -18,6 +18,15 @@ Caiati, V., Bedogni, L., Bononi, L., Ferrero, F., Fiore, M., & Vesco, A. (2016).
 `cited data portal:  http://dati.comune.bologna.it/ `  
 
 - used for result evaluation (e.g., as ground truth)
+
+e.g.1:
+
+Chirigati, F., Doraiswamy, H., Damoulas, T., & Freire, J. (2016). Data Polygamy: The Many-Many Relationships Among Urban Spatio-Temporal Data Sets. In Proceedings of the 2016 International Conference on Management of Data (pp. 1011–1025). New York, NY, USA: ACM. https://doi.org/10.1145/2882903.2915245
+
+> The second collection, referred to as NYC Open, was primarily used to test the performance of our framework. It consists of 300 spatio-temporal data sets from NYC Open Data [27]
+
+> cited: NYC Open Data. https: // nycopendata.socrata.com.
+
 - used to demonstrate the effectiveness of a proposed new method (e.g., a new visualization method). 
 - Providing innovative services or platforms based on OGD (e.g., an application that aggregates all air pollution information)
 - Providing study background (e.g., supporting a claim made in Introduction part, or describing the study area)
