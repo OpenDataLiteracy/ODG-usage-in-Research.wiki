@@ -77,7 +77,7 @@ Annie's annotation of the 50 samples: https://docs.google.com/a/uw.edu/spreadshe
 
 Nic and Annie determine in this round:
 - whether an article should be included in our analysis according to Inclusion/Exclusion criteria
-- what purposes OGD serve in a research paper
+- what purposes OGD serve in a research paper, see https://github.com/OpenDataLiteracy/ODG-usage-in-Research/wiki/OGD-use-cases-and-usage-types for types of use and examples. 
 
 
 ## descriptive analysis ##
