@@ -27,17 +27,19 @@ After removing duplicates and retaining only journal/conferences articles: 2377
 
 - list of open data portals on data.gov  https://www.data.gov/open-gov/   
 
-for example: "data.seattle.gov" in full text (or all fields including references if fulltext search not available)
-for example, in Scopus:
+for example: "data.seattle.gov" in full text and references
 
-_ALL ( "odaa.dk"  OR  "open.alabama.gov"  OR  "data.alberta.ca"  OR  "cabq.gov/abq-data"  OR  "alkmaar.nl/opendat"  OR  "datacatalogs.org/catalog/allerdal"  OR  "os.amsterdam.nl"  OR  "data.angers.fr"  OR  "a2gov.org/data"  OR  "opendata.antwerpen.be" )  AND  PUBYEAR  >  2008  AND  ( LIMIT-TO ( DOCTYPE ,  "ar" )  OR  LIMIT-TO ( DOCTYPE ,  "cp" ) )  AND  ( LIMIT-TO ( LANGUAGE ,  "English" ) ) _
+**in Scopus:**
 
-in IEEE:
+ALL ( "odaa.dk"  OR  "open.alabama.gov"  OR  "data.alberta.ca"  OR  "cabq.gov/abq-data"  OR  "alkmaar.nl/opendat"  OR  "datacatalogs.org/catalog/allerdal"  OR  "os.amsterdam.nl"  OR  "data.angers.fr"  OR  "a2gov.org/data"  OR  "opendata.antwerpen.be" )  AND  PUBYEAR  >  2008  AND  ( LIMIT-TO ( DOCTYPE ,  "ar" )  OR  LIMIT-TO ( DOCTYPE ,  "cp" ) )  AND  ( LIMIT-TO ( LANGUAGE ,  "English" ) ) 
 
-_("odaa.dk" OR "open.alabama.gov" OR "data.alberta.ca" OR "cabq.gov/abq-data" OR "alkmaar.nl/opendat" OR "datacatalogs.org/catalog/allerdal" OR "os.amsterdam.nl" OR "data.angers.fr" OR "a2gov.org/data" OR "opendata.antwerpen.be") _
-_and refined by_
-_Content Type: Conference Publications Journals & Magazines Early Access Articles   _
-_Year: 2009-2018 _  
+**in IEEE:**
+
+("odaa.dk" OR "open.alabama.gov" OR "data.alberta.ca" OR "cabq.gov/abq-data" OR "alkmaar.nl/opendat" OR "datacatalogs.org/catalog/allerdal" OR "os.amsterdam.nl" OR "data.angers.fr" OR "a2gov.org/data" OR "opendata.antwerpen.be") 
+
+and refined by Content Type: Conference Publications Journals & Magazines Early Access Articles   
+
+Year: 2009-2018 
 
 
 ## Selection ##
