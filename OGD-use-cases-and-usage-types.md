@@ -7,6 +7,20 @@
 ## Use types ##
 
 #### 1. OGD as the main data source for new analysis ####
+
+e.g.1:
+
+Galbrun, E., Pelechrinis, K., & Terzi, E. (2016). Urban navigation beyond shortest route: The case of safe paths. Information Systems, 57, 160–171. https://doi.org/10.1016/j.is.2015.10.005
+
+
+> Speciﬁcally, using crime data from Chicago and Philadelphia we develop a risk model for their street urban network, which allows us to estimate the relative probability of a crime on any road segment.
+
+`cited:  
+- Crimes Chicago—Data Portal: 〈https://data.cityofchicago.org/public-safety/crimes-2001-to-present/ijzp-q8t2〉.
+-  Crimes Philadelphia—Open Data: 〈http://www.opendataphilly.org/opendata/resource/215/philadelphia-police-part-one-crime-
+incidents〉.`
+
+
 #### 2. OGD as the ancillary data source for new analysis (e.g., as base map) ####
 
 eg1:
