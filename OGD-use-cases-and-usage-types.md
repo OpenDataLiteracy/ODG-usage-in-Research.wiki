@@ -15,7 +15,7 @@ Caiati, V., Bedogni, L., Bononi, L., Ferrero, F., Fiore, M., & Vesco, A. (2016).
  
 > "The map of statistical areas of the city of Bologna is publicly available via the Open Data Portal of the Bologna municipality [8] as a shape ﬁle format."
 
-cited data portal:  http://dati.comune.bologna.it/   
+`cited data portal:  http://dati.comune.bologna.it/ `  
 
 - used for result evaluation (e.g., as ground truth)
 - used to demonstrate the effectiveness of a proposed new method (e.g., a new visualization method). 
