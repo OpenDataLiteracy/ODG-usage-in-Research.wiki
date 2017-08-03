@@ -66,3 +66,13 @@ Miranda, F., Doraiswamy, H., Lage, M., Zhao, K., Gonçalves, B., Wilson, L., …
 > Our current implementation assumes that the data set consists of a set of points each consisting of spatial and temporal attributes. We would like to note that this is a indeed the most common format for spatio-temporal urban data sets. For example, NYC alone has released over 1300 data sets of which several datasets have spatio-temporal attributes in the above format [6]. Publicly available geo-tagged social media data sets also follow this format. Thus, any of these data sets can be used with our current implementation as is. Other spatio-temporal data sets from NYC open data provide data corresponding to pre-deﬁned partitions of the city such as neighborhoods and zip-codes. 
 
 `in Future work, implicitly cited NYC open data`
+
+## Question
+
+- Can a dataset have multiple categorizations?
+- `RESEARCH ARTICLE: GPI Island Style: Localizing the Genuine Progress Indicator to Hawaii` is a good example. They use OGD from Maryland and other states to create a composite dataset. But, they also use data from Hawaii as background info (showing previous GDP calculations) as well as an input to their model for GPI... So it seems they've used OGD in the ways:
+- - To create a composite dataset
+- - As evaluation or baseline for comparing their study
+- - As original source of analysis (Hawaii) 
+- - As ancillary or background information (previous year estimated of GDP from Hawaii) 
+
