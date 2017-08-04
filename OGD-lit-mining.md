@@ -62,7 +62,7 @@ Question: Does Census data count as open government data? What about data gather
 ## Timeline ##
 - retrieve materials and remove duplicates  (August, 4th)
 - Nic and Annie examine 50 samples (From Scopus sample 1 ~ 50) to determine in/out (August, 4th)
-- Nic and Annie examine anther 50 samples to determine use types (August, 11st)
+- Nic and Annie examine anther 50 samples (plus previous 50 samples) to determine use types (August, 11st)
 - Write lit retrieval outline (August, 11st)
 - Finalize a set of papers to be analyzed  (August 11st)
 - descriptive analysis (year, subjects, trends) (August 18th)
