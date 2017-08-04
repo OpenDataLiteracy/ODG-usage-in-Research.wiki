@@ -50,7 +50,7 @@ Chirigati, F., Doraiswamy, H., Damoulas, T., & Freire, J. (2016). Data Polygamy:
 ### notes ###
 - distinction between main data source and ancillary data source is whether the data source ???
 - distinction between ancillary data source and study background is whether the data was used in main analysis.
-- a papar may use multiple sources of OGD and use OGD for multiple purposes. 
+- a paper may use multiple sources of OGD and use OGD for multiple purposes. 
 
 ## potential use of OGD in research ##
 
@@ -69,7 +69,7 @@ Miranda, F., Doraiswamy, H., Lage, M., Zhao, K., Gonçalves, B., Wilson, L., …
 
 ## Question
 
-- Can a dataset have multiple categorizations?
+- Can a dataset have multiple categorizations? - Yes. Codes are not mutually exclusive. 
 - `RESEARCH ARTICLE: GPI Island Style: Localizing the Genuine Progress Indicator to Hawaii` is a good example. They use OGD from Maryland and other states to create a composite dataset. But, they also use data from Hawaii as background info (showing previous GDP calculations) as well as an input to their model for GPI... So it seems they've used OGD in the ways:
 - - To create a composite dataset
 - - As evaluation or baseline for comparing their study
