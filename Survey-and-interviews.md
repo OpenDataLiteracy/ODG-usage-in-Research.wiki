@@ -15,6 +15,7 @@ The aims of the survey/interview focus on researchers awareness of , intentions 
 ## Pilot ##
 - survey distributed to Urban@UW  (August 4th)
 - Analysis of pilot survey results (August 11th)
+- Survey sampling strategy (August 25th)
 
 ## Sampling ##
 - develop sampling strategy (August 11th)
