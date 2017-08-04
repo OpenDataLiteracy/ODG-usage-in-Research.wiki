@@ -57,11 +57,12 @@ Exclusion Criteria:
 - Pre 2009
 
 Question: Does Census data count as open government data? What about data gathered or available from national research laboratories? 
-- retain for now
+- retain for now, but may exclude from further analysis. 
 
 ## Timeline ##
 - retrieve materials and remove duplicates  (August, 4th)
-- Nic and Annie examine 50 samples (August, 4th)
+- Nic and Annie examine 50 samples to determine in/out (August, 4th)
+- Nic and Annie examine anther 50 samples to determine use types (August, 11th)
 - Finalize a set of papers to be analyzed  (August 11th)
 - descriptive analysis (year, subjects, trends) (August 18th)
 - Nic and Annie examine a sample of papers to determining their classification (August 18th)
