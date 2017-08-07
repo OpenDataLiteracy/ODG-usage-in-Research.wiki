@@ -21,7 +21,7 @@ Galbrun, E., Pelechrinis, K., & Terzi, E. (2016). Urban navigation beyond shorte
 incidents〉.`
 
 
-#### 2. OGD as the ancillary data source for new analysis (e.g., as base map) ####
+#### 2. OGD as the ancillary data source for new analysis (e.g., as base map, supporting sampling strategy, conceding sampling bias.) ####
 
 eg1:
 
