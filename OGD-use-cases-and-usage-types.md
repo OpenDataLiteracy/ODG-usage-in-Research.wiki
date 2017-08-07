@@ -81,10 +81,17 @@ Miranda, F., Doraiswamy, H., Lage, M., Zhao, K., Gonçalves, B., Wilson, L., …
 
 ## Question
 
-- Can a dataset have multiple categorizations? - Yes. Codes are not mutually exclusive. 
+- 1. Can a dataset have multiple categorizations? - Yes. Codes are not mutually exclusive. 
 - `RESEARCH ARTICLE: GPI Island Style: Localizing the Genuine Progress Indicator to Hawaii` is a good example. They use OGD from Maryland and other states to create a composite dataset. But, they also use data from Hawaii as background info (showing previous GDP calculations) as well as an input to their model for GPI... So it seems they've used OGD in the ways:
 - - To create a composite dataset
 - - As evaluation or baseline for comparing their study
 - - As original source of analysis (Hawaii) 
 - - As ancillary or background information (previous year estimated of GDP from Hawaii) 
 
+
+- 2. The use of OGD from sources outside search string
+`Behaviour of Car Drivers in Accidents used to Estimate the Benefit of Car Antilock Brake System on Indian Highways`
+
+> Two important data sources are available, which are officially released by the government of India. The first one is ‘Road Accidents in India’ by Ministry of Road Transport and Highways, Transport Research Wing; this report contains key information on various aspects of road accidents in the country during the calendar year [1]. The second one is ‘Accidental deaths and suicides in India’ brought out by National Crime Records Bureau Ministry of Home Affairs. 
+
+Neither of them was in search string.
