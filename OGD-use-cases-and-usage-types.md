@@ -47,7 +47,7 @@ Chirigati, F., Doraiswamy, H., Damoulas, T., & Freire, J. (2016). Data Polygamy:
 
 #### 7. Creating a composite data sets. ####
 
-#### 8. aiding results interpreting. ###
+#### 8. aiding results interpreting (e.g., in discussion or results part). ###
  e.g.
 
 Time till death study: How soon after “first contact” is a non-biologically related male likely to kill his partners child?- ClinicalKey. (n.d.). 
