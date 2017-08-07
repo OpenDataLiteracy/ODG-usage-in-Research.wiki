@@ -89,7 +89,7 @@ Miranda, F., Doraiswamy, H., Lage, M., Zhao, K., Gonçalves, B., Wilson, L., …
 - - As ancillary or background information (previous year estimated of GDP from Hawaii) 
 
 
-- 2. The use of OGD from sources outside search string
+- The use of OGD from sources outside search string
 `Behaviour of Car Drivers in Accidents used to Estimate the Benefit of Car Antilock Brake System on Indian Highways`
 
 > Two important data sources are available, which are officially released by the government of India. The first one is ‘Road Accidents in India’ by Ministry of Road Transport and Highways, Transport Research Wing; this report contains key information on various aspects of road accidents in the country during the calendar year [1]. The second one is ‘Accidental deaths and suicides in India’ brought out by National Crime Records Bureau Ministry of Home Affairs. 
