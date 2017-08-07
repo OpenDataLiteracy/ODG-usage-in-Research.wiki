@@ -47,6 +47,18 @@ Chirigati, F., Doraiswamy, H., Damoulas, T., & Freire, J. (2016). Data Polygamy:
 
 #### 7. Creating a composite data sets. ####
 
+#### 8. aiding results interpreting. ###
+ e.g.
+
+Time till death study: How soon after “first contact” is a non-biologically related male likely to kill his partners child?- ClinicalKey. (n.d.). 
+
+> Although there is insufficient data about the mothers' financial status or size of their living quarters, 4/15 (27%) were unemployed. This is more than twice the highest unemployment rate of 10.5% at the height of the most recent recession [10].The need to have URAMs babysit instead of the victims' biological fathers (absent for a variety of reasons) or other relatives, suggests that these mothers were experiencing significant social and financial pressures.
+
+`cited in DISCUSSION: January 2010 unemployment rates. Stats Indiana; September 2014. http://www.
+stats.indiana.edu/maptools/maps/thematic/laus/laus_01_2010.png`
+
+
+
 ### notes ###
 - distinction between main data source and ancillary data source is whether the data source ???
 - distinction between ancillary data source and study background is whether the data was used in main analysis.
