@@ -80,7 +80,8 @@ Annie's annotation of first 50 samples: https://docs.google.com/a/uw.edu/spreads
 Annie's annotation of second round 100 samples from Springer:
 
 https://docs.google.com/a/uw.edu/spreadsheets/d/1PufdOkukrXerqiuvrhhSv1aFcw1hcU016UvYDvP2H58/edit?usp=sharing
-
+ 
+or use copy on Github : https://github.com/OpenDataLiteracy/ODG-usage-in-Research/blob/master/lit_mining/Springer_sample2_20170808_Annie.xlsx  
 
 Nic and Annie determine in this round:
 - whether an article should be included in our analysis according to Inclusion/Exclusion criteria
