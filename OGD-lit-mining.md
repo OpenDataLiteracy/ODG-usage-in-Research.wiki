@@ -74,17 +74,20 @@ Question: Does Census data count as open government data? What about data gather
 
 ## initial samples coding ##
 
-Annie's annotation of first 50 samples: https://docs.google.com/a/uw.edu/spreadsheets/d/1DrfMxdu4L1FjeGx9T7e3JMDp5APZ52lj40awMphG4iU/edit?usp=sharing   
+**Annie's annotation of first 50 samples:** https://docs.google.com/a/uw.edu/spreadsheets/d/1DrfMxdu4L1FjeGx9T7e3JMDp5APZ52lj40awMphG4iU/edit?usp=sharing   
 
+Nic and Annie determine in this round:
+- whether an article should be included in our analysis according to Inclusion/Exclusion criteria
+- what purposes OGD serve in a research paper, see https://github.com/OpenDataLiteracy/ODG-usage-in-Research/wiki/OGD-use-cases-and-usage-types for types of use and examples. 
 
-Annie's annotation of second round 100 samples from Springer:
+**Annie's annotation of second round 100 samples from Springer:**
 
 https://docs.google.com/a/uw.edu/spreadsheets/d/1PufdOkukrXerqiuvrhhSv1aFcw1hcU016UvYDvP2H58/edit?usp=sharing
  
 or use copy on Github : https://github.com/OpenDataLiteracy/ODG-usage-in-Research/blob/master/lit_mining/Springer_sample2_20170808_Annie.xlsx  
 
 Nic and Annie determine in this round:
-- whether an article should be included in our analysis according to Inclusion/Exclusion criteria
+
 - what purposes OGD serve in a research paper, see https://github.com/OpenDataLiteracy/ODG-usage-in-Research/wiki/OGD-use-cases-and-usage-types for types of use and examples. 
 
 
