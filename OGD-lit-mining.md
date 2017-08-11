@@ -66,7 +66,7 @@ Question: Does Census data count as open government data? What about data gather
 - Write lit retrieval outline (August, 11st)
 - Finalize a set of papers to be analyzed  (August 11st)
 - descriptive analysis (year, subjects, trends) (August 18th)
-- Nic and Annie examine a sample of papers to determining their classification (August 18th)
+- Nic and Annie examine a sample of papers to determining their use types/classification (August 18th)
 - classification of utilization (August 25th)
 - classification of types/sources of OGD used. (August 25th)
 - select typical use cases
@@ -93,3 +93,13 @@ Nic and Annie determine in this round:
 
 ## descriptive analysis ##
 keywords, journal categories (http://www.scimagojr.com/journalrank.php), author affiliations
+
+- journal categories: http://www.scimagojr.com/journalrank.php or Scopus Source List from https://www.elsevier.com/solutions/scopus/content 
+
+- keywords
+
+- author affiliations
+
+- journal/conference publisher countries
+
+- OGD sources. 
