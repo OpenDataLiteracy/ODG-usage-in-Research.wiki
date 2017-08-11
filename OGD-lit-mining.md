@@ -92,7 +92,6 @@ Nic and Annie determine in this round:
 
 
 ## descriptive analysis ##
-keywords, journal categories (http://www.scimagojr.com/journalrank.php), author affiliations
 
 - journal categories: http://www.scimagojr.com/journalrank.php or Scopus Source List from https://www.elsevier.com/solutions/scopus/content 
 
