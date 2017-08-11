@@ -31,6 +31,15 @@ Caiati, V., Bedogni, L., Bononi, L., Ferrero, F., Fiore, M., & Vesco, A. (2016).
 
 `cited data portal:  http://dati.comune.bologna.it/ `  
 
+
+e.g.2
+
+Evans, J., Kaptoge, S., Caleyachetty, R., Di Angelantonio, E., Lewis, C., Parameshwar, K., & Pettit, S. J. (2016). Socioeconomic Deprivation and Survival After Heart Transplantation in England An Analysis of the United Kingdom Transplant Registry. Circulation-Cardiovascular Quality And Outcomes, 9(6), 695–703. https://doi.org/10.1161/CIRCOUTCOMES.116.002652
+
+`The UK index of multiple deprivation (IMD) was used to measure SED. The UK IMD is a local area-based model with 7 domains: (1) income, (2) employment, (3) health and disability, (4) education, skills and training, (5) barriers to housing and services, (6) living environment, and (7) crime. Each domain is assessed for 32 482 lower layer super output areas in England (each of which has ≈1000–1500 residents) and used to rank the relative deprivation of lower super output areas. We obtained the IMD rank for each patient using their postcode at the time of transplantation and the 2010 UK IMD data set.14 Patients were categorized into 5 quintiles of deprivation based on the rank of the layer super output areas in which they lived at the time of transplantation, with group 1 being the most deprived and group 5 the least deprived.`
+
+`cited : UK Index of Multiple Deprivation. Published by Department for Communities and Local Government, UK. https://data.gov.uk/dataset/index-of-multiple-deprivation. `
+
 #### 3. used for result evaluation (e.g., as ground truth) ####
 
 e.g.1:
@@ -42,8 +51,29 @@ Chirigati, F., Doraiswamy, H., Damoulas, T., & Freire, J. (2016). Data Polygamy:
 `cited: NYC Open Data. https: // nycopendata.socrata.com.`
 
 #### 4. used to demonstrate the effectiveness of a proposed new method (e.g., a new visualization method). ####
+
+e.g.1
+Martin, T. P., Rahim, N. A., & Majidian, A. (2013). A general approach to the measurement of change in fuzzy concept lattices. Soft Computing, 17(12), 2223–2234.
+
+
+`The methods described here enable us to compare lattices without having to visualise a large number of concepts. As an illustration of their use (and validation of the algorithms in relatively large datasets) we have applied the algorithms to data on road trafﬁc accidents in the UK during 2010, taken from http://data.gov.uk/dataset/ road-accidents-safety-data (downloaded Feb 10, 2012). The tables contain location, time, road type, speed limit, accident details and other contextual data of 154,414 reported road trafﬁc accidents across the UK.`
+
+
+
+
+
 #### 5. Providing innovative services or platforms based on OGD (e.g., an application that aggregates all air pollution information) ####
+
 #### 6. Providing study background (e.g., supporting a claim made in Introduction part, or describing the study area) ####
+
+e.g.1
+
+Okotto, L., Okotto-Okotto, J., Price, H., Pedley, S., & Wright, J. (2015). Socio-economic aspects of domestic groundwater consumption, vending and use in Kisumu, Kenya. Applied Geography, 58, 189–197. https://doi.org/10.1016/j.apgeog.2015.02.009
+
+
+> Study area: Kisumu is Kenya's third largest city, with an estimated population in its urban core of 259,258 at the time of the 2009 census (Kenya Open Data Project, 2014). Within the city, there are eight informal settlement areas that generally lack access to sewered sanitation and reliable piped water, which surround higher income, more centrally located neighbourhoods such as Milimani....
+
+`Cited: Kenya Open Data Project, 2014 Kenya Open Data Project 2009 Census, Vol. 1 (2014) Table 3 Rural and Urban Population. Available at https://www.opendata.go.ke/`
 
 #### 7. Creating a composite data sets. ####
 
