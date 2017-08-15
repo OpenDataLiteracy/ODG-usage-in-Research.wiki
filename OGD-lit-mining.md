@@ -53,7 +53,7 @@ Inclusion Criteria:
 - Only full-text accessible (qualification on this)
 
 Exclusion Criteria:
-- Articles describing the importance of open data, describing the OGD platforms/data holdings but not the actual datasets,  or reviewing open data policies (and do not actually analyze data)  
+- Articles describing the importance of open data, describing the OGD platforms(technology/policy/usage)/data holdings but not the actual datasets,  or reviewing open data policies (and do not actually analyze data)  
 - Pre 2009
 
 Question: Does Census data count as open government data? What about data gathered or available from national research laboratories? 
