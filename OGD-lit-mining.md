@@ -93,6 +93,17 @@ Nic and Annie determine in this round:
 - what purposes OGD serve in a research paper, see https://github.com/OpenDataLiteracy/ODG-usage-in-Research/wiki/OGD-use-cases-and-usage-types for types of use and examples. 
 
 
+
+** Third round of annotation of 50 samples from Springer **
+- Google spreadsheet : https://docs.google.com/a/uw.edu/spreadsheets/d/1AX7C-R4QXs-apq8X2U_h1VLANfLvLyIb0Y571ZcwmZo/edit?usp=sharing
+
+- Github link: 
+
+
+Nic and Annie determine in this round:
+- whether an article should be included in our analysis according to Inclusion/Exclusion criteria
+- what purposes OGD serve in a research paper, see https://github.com/OpenDataLiteracy/ODG-usage-in-Research/wiki/OGD-use-cases-and-usage-types for types of use and examples. 
+
 ## descriptive analysis ##
 
 - journal categories: http://www.scimagojr.com/journalrank.php or Scopus Source List from https://www.elsevier.com/solutions/scopus/content 
