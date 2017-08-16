@@ -68,7 +68,7 @@ Question: Does Census data count as open government data? What about data gather
 - Write lit retrieval outline (August, 11st)
 - Finalize a set of papers to be analyzed  (August 11st)
 - descriptive analysis (year, subjects, trends) (August 18th)
-- Nic and Annie examine a sample of papers to determining their use types/classification (August 18th)
+
 - classification of utilization (August 25th)
 - classification of types/sources of OGD used. (August 25th)
 - select typical use cases
@@ -94,7 +94,7 @@ Nic and Annie determine in this round:
 
 
 
-** Third round of annotation of 50 samples from Springer **
+**Third round of annotation of 50 samples from Springer**
 - Google spreadsheet : https://docs.google.com/a/uw.edu/spreadsheets/d/1AX7C-R4QXs-apq8X2U_h1VLANfLvLyIb0Y571ZcwmZo/edit?usp=sharing
 
 - Github link: https://github.com/OpenDataLiteracy/ODG-usage-in-Research/tree/master/lit_mining 
