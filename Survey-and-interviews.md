@@ -15,7 +15,11 @@ The aims of the survey/interview focus on researchers awareness of , intentions 
 ## Survey Pilot ##
 - survey distributed to Urban@UW  (August 4th)
 - Analysis of pilot survey results (August 11th)
+
+note: survey instrument was modified on 2017/08/18, some of the fields are made required, and "economic" and "demographic" were added as an option for OGD type. 
+
 - expand pilot ? (August 25th)
+
 
 ## Sampling ##
 - develop sampling strategy (August 25th)
