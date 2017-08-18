@@ -8,7 +8,7 @@ https://www.washington.edu/about/academics/departments/
 - Contact those who left name/email for interview
 - ask them feedback on survey/interview
 
-- open data institute in UK / twitter / open data working group/ 
+- open data institute in UK / twitter / open data working group
 
 
 
