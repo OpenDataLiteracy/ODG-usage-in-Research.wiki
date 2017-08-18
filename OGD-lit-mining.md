@@ -67,11 +67,11 @@ Question: Does Census data count as open government data? What about data gather
 
 - Write lit retrieval outline (August, 11st)
 - Finalize a set of papers to be analyzed  (August 11st)
-- descriptive analysis (year, subjects, trends) (August 18th)
+- descriptive analysis (year, subjects, trends) (August 30th)
 
-- classification of utilization (August 25th)
-- classification of types/sources of OGD used. (August 25th)
-- select typical use cases
+- classification of utilization (August 30th)
+- classification of types/sources of OGD used. (August 30th)
+- select typical use cases (August 30)
 - estimate impact via paper citation/journal IF. (September 22)
 
 ## initial samples coding ##
