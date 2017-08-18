@@ -12,9 +12,10 @@ The aims of the survey/interview focus on researchers awareness of , intentions 
 - How much impact OGD has made through advancing academic research?
 - How to promote the use of OGD in research?
 
-## Pilot ##
+## Survey Pilot ##
 - survey distributed to Urban@UW  (August 4th)
 - Analysis of pilot survey results (August 11th)
+- expand pilot ? (August 25th)
 
 ## Sampling ##
 - develop sampling strategy (August 25th)
