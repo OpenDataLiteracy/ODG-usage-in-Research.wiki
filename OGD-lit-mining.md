@@ -71,8 +71,9 @@ Question: Does Census data count as open government data? What about data gather
 
 - classification of utilization (August 30th)
 - classification of types/sources of OGD used. (August 30th)
-- select typical use cases (August 30)
+- select and analyse typical use cases (August 30)
 - estimate impact via paper citation/journal IF. (September 22)
+- draft writing (September 30)
 
 ## initial samples coding ##
 
