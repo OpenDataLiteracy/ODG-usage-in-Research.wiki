@@ -16,7 +16,9 @@ The aims of the survey/interview focus on researchers awareness of , intentions 
 - survey distributed to Urban@UW  (August 4th)
 - Analysis of pilot survey results (August 11th)
 
-note: survey instrument was modified on 2017/08/18, some of the fields are made required, and "economic" and "demographic" were added as an option for OGD type. 
+instrument change note: survey instrument was modified on 2017/08/18, some of the fields are made required, and "economic" and "demographic" were added as an option for OGD type. 
+
+on 2017/08/21, added "This is the end of the survey, please share with us any thoughts regarding OGD usage in research. Thank you!" to section 4, where people choose the two options of "did not use OGD for research". By the time this change happens, there are already 15 polls submitted.
 
 - expand pilot ? (August 25th)
 
