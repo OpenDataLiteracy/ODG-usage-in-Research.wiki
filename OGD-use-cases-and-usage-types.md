@@ -21,6 +21,13 @@ Galbrun, E., Pelechrinis, K., & Terzi, E. (2016). Urban navigation beyond shorte
 incidents〉.`
 
 
+
+e.g.2  Zheng, Y., Liu, T., Wang, Y., Zhu, Y., Liu, Y., & Chang, E. (2014). Diagnosing New York City’s Noises with Ubiquitous Data. In Proceedings of the 2014 ACM International Joint Conference on Pervasive and Ubiquitous Computing (pp. 715–725). New York, NY, USA: ACM. https://doi.org/10.1145/2632048.2632102
+
+
+
+
+
 #### 2. OGD as the ancillary data source for new analysis (e.g., as base map, supporting sampling strategy, conceding sampling bias.) ####
 
 eg1:
@@ -92,7 +99,7 @@ stats.indiana.edu/maptools/maps/thematic/laus/laus_01_2010.png`
 ### notes ###
 - distinction between main data source and ancillary data source is whether the data source ???
 - distinction between ancillary data source and study background is whether the data was used in main analysis.
-- a paper may use multiple sources of OGD and use OGD for multiple purposes. 
+- a paper may use multiple sources of OGD and use OGD for multiple purposes. For example, Frias-Martinez, Vanessa, and Enrique Frias-Martinez. "Spectral clustering for sensing urban land use using Twitter activity." Engineering Applications of Artificial Intelligence 35 (2014): 237-245.
 
 ## potential use of OGD in research ##
 
