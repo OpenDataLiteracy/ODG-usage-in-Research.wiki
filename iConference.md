@@ -24,7 +24,7 @@ To better understand the transfer of open government data initiatives to academi
 - Data and Method
 
 - Result
-  - descriptive analysis  (# of retrievals, author locations, sources (local/federal))
+  - descriptive analysis  (# of retrievals per year, author locations, sources (local/federal))
   - research areas that used OGD
   - types of utilization
   - Themes of OGD used in research
