@@ -84,7 +84,7 @@ Okotto, L., Okotto-Okotto, J., Price, H., Pedley, S., & Wright, J. (2015). Socio
 
 #### 7. Creating a composite data sets. ####
 
-e.g.
+e.g.1
 
 Balch, W. M., Gibb, S. W., Mitchell, B. G., Poulton, A. J., & Sosik, H. M. (2016). A compilation of global bio-optical in situ data for ocean-colour satellite applications. Earth System Science Data, 8(1), 235.
 
@@ -94,6 +94,16 @@ Technical Memorandum NESDIS NGDC-24. National Geo-physical Data Center, NOAA, av
 > The compiled merged data were compared with the original sets to certify that no errors occurred during the merging. As
 > a ﬁnal step, a water-column (station) depth was recorded for each observation, which was the closest water-column depth
 > from the ETOPO1 global relief model (National Geophys-ical Data Center ETOPO1; Amante and Eakins, 2009). For observations where the closest water depth was above sea level (e.g. data collected very near the coast), it was given the value of zero.
+
+
+e.g.2
+
+Parikh, N., Hayatnagarkar, H. G., Beckman, R. J., Marathe, M. V., & Swarup, S. (2016). A comparison of multiple behavior models in a simulation of the aftermath of an improvised nuclear detonation. Autonomous Agents and Multi-Agent Systems, 30(6), 1148–1174.
+
+`cited: http://data.dc.gov`
+
+> A synthetic population of college students living in dormitories is created separately for major colleges in the DSA. Data about the number of dorm students in each college and college boundary are obtained from CityTownInfo4 and the District of Columbia public access online Data Catalog5 respectively. For simplicity, students are assigned only two types of activities, staying in the dorm and school activities located at any of the locations within their college campus.
+
 
 #### 8. aiding results interpreting (e.g., in discussion or results part). ###
  e.g.
