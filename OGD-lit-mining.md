@@ -65,6 +65,7 @@ Question: Does Census data count as open government data? What about data gather
 - Nic and Annie examine anther 98 samples (Springer 1~98) to determine use types (August, 11st)
 - Nic and Annie examine anther 52 samples (Springer 99~150) to determine in/out and use types (August, 18st)
 - Nic and Annie examine 10 samples (Springer 185, 191-194, 196, 198,199,200,203) to determine usage types (8.29)
+- Nic and Annie examine 50 samples (Scopus, 52-114, only those determined as "in") to determine usage types (8.29)
 
 - Write lit retrieval outline (August, 11st)
 - Finalize a set of papers to be analyzed  (August 11st)
