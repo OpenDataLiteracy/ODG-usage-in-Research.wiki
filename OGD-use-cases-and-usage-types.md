@@ -84,6 +84,8 @@ Okotto, L., Okotto-Okotto, J., Price, H., Pedley, S., & Wright, J. (2015). Socio
 
 #### 7. Creating a composite data sets. ####
 
+Assign to this utilization type 1) when the purpose of the article is to create a dataset (i.e., published in data journals such as Scientific Data or Earth System Science Data) and OGD was an ingredient; 2) when the paper explicitly pointed out that a synthetic/integrated/composite dataset was created using OGD.
+
 e.g.1
 
 Balch, W. M., Gibb, S. W., Mitchell, B. G., Poulton, A. J., & Sosik, H. M. (2016). A compilation of global bio-optical in situ data for ocean-colour satellite applications. Earth System Science Data, 8(1), 235.
