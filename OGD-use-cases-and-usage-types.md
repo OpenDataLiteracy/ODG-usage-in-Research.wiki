@@ -158,3 +158,8 @@ Miranda, F., Doraiswamy, H., Lage, M., Zhao, K., Gonçalves, B., Wilson, L., …
 > Two important data sources are available, which are officially released by the government of India. The first one is ‘Road Accidents in India’ by Ministry of Road Transport and Highways, Transport Research Wing; this report contains key information on various aspects of road accidents in the country during the calendar year [1]. The second one is ‘Accidental deaths and suicides in India’ brought out by National Crime Records Bureau Ministry of Home Affairs. 
 
 Neither of them was in search string.
+
+
+## Notes ##
+
+- five processes of OGD use: data to facts, information, interface, data, and services. Proposed by Tim Davies in "Open data, democracy and public sector reform. A look at open government data use from data.gov.uk ". The five processes correspond well to utilization types. 
