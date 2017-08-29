@@ -84,6 +84,17 @@ Okotto, L., Okotto-Okotto, J., Price, H., Pedley, S., & Wright, J. (2015). Socio
 
 #### 7. Creating a composite data sets. ####
 
+e.g.
+
+Balch, W. M., Gibb, S. W., Mitchell, B. G., Poulton, A. J., & Sosik, H. M. (2016). A compilation of global bio-optical in situ data for ocean-colour satellite applications. Earth System Science Data, 8(1), 235.
+
+`cited: Amante, C. and Eakins, B. W.: ETOPO1, 1 Arc-Minute Global Relief Model: Procedures, Data Sources and Analysis, NOAA
+Technical Memorandum NESDIS NGDC-24. National Geo-physical Data Center, NOAA, available at: https://catalog.data.gov/dataset/etopo1-1-arc-minute-global-relief-model/resource/9e53be26-60cb-4139-b70c-51a2c4561bbb (last access: 3 June 2016), 2009.`
+
+> The compiled merged data were compared with the original sets to certify that no errors occurred during the merging. As
+> a ﬁnal step, a water-column (station) depth was recorded for each observation, which was the closest water-column depth
+> from the ETOPO1 global relief model (National Geophys-ical Data Center ETOPO1; Amante and Eakins, 2009). For observations where the closest water depth was above sea level (e.g. data collected very near the coast), it was given the value of zero.
+
 #### 8. aiding results interpreting (e.g., in discussion or results part). ###
  e.g.
 
