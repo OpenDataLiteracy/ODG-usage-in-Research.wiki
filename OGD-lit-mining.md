@@ -108,7 +108,7 @@ Nic and Annie determine in this round:
 
 
 
-4th round of annotation, 10 samples:
+**4th round of annotation, 10 samples:**
 https://docs.google.com/a/uw.edu/spreadsheets/d/1MX2FjN1HyJ3x4RCAPdDmqMeFxsvMTR3loOSRZfpZKBg/edit?usp=sharing
 
 
