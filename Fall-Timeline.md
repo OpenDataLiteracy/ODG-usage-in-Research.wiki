@@ -14,14 +14,14 @@
 -  Results documentation (11.17) 
 
 
-Interviews: 
+## Interviews: 
 -  Instrument development (complete) 
 -  Transcription and preliminary analysis of the first interview (10.27) 
 -  Instrument revision and sampling strategy (10.27) 
 -  Interview and transcription (goals: 6 or more interviews) (10.27 – 11.24) 
 -  Data analysis (12.8) 
  
-Reporting 
+## Reporting 
 -  Preliminary draft (complete) 
 -  Literature review and background (12.15) 
 -  Methods and results (12.15) 
