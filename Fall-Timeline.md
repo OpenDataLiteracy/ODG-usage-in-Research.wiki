@@ -12,6 +12,7 @@
 ## Survey
 -  Instrument development and pilot (complete) 
 -  Revise instrument based on pilot **(10.23) **
+
 ref: https://www.europeandataportal.eu/sites/default/files/edp_analytical_report_n5_-_barriers_in_open_data.pdf   
 ref: http://www.tandfonline.com/doi/abs/10.1080/10580530.2012.716740  
   
