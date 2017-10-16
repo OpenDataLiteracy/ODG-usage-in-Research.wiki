@@ -1,21 +1,33 @@
 ## Lit Mining
 
 -  Preliminary Data Analysis (done)
+-  Deposit cleaned data/code and documents to Github. Create detailed description of data processing procedure **(10.23)**
+-  Create a table describing available data sources and their limitations, provide justifications for our choice of sources. **(10.23)**
+-  Explore Web of Science and PubMed text mining/ citation mining interface **(10.23)**
+-  Brainstorm additional analysis we can do on top of iConference paper **(10.23)**
 -  Further Data analysis (10.27) 
 -  Complete results reporting (11.3) 
 -  Deposit data and code (11.10) 
 
 ## Survey
 -  Instrument development and pilot (complete) 
--  Revise instrument based on pilot (10.20) 
--  Research design (sampling and data analysis strategy) (10.20) 
--  Distribute and monitor survey (10.20 – 10.27) 
+-  Revise instrument based on pilot **(10.23) **
+ref: https://www.europeandataportal.eu/sites/default/files/edp_analytical_report_n5_-_barriers_in_open_data.pdf   
+ref: http://www.tandfonline.com/doi/abs/10.1080/10580530.2012.716740  
+  
+-  Compile a list of potential participants from Lit Mining **(10.23)**
+-  Research design (sampling and data analysis strategy)** (10.23) **
+
+-  Distribute and monitor survey (10.23 – 10.27) 
 -  Data analysis (11.10) 
 -  Results documentation (11.17) 
 
 
 ## Interviews: 
 -  Instrument development (complete) 
+-  Email invitation draft review **(10.23)**
+-  Revise interview instrument **(10.23)**
+
 -  Transcription and preliminary analysis of the first interview (10.27) 
 -  Instrument revision and sampling strategy (10.27) 
 -  Interview and transcription (goals: 6 or more interviews) (10.27 – 11.24) 
