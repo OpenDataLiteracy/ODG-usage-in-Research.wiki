@@ -11,13 +11,13 @@
 
 ## Survey
 -  Instrument development and pilot (complete) 
--  Revise instrument based on pilot **(10.23) **
+-  Revise instrument based on pilot  **(10.23) **
 
 ref: https://www.europeandataportal.eu/sites/default/files/edp_analytical_report_n5_-_barriers_in_open_data.pdf   
 ref: http://www.tandfonline.com/doi/abs/10.1080/10580530.2012.716740  
   
 -  Compile a list of potential participants from Lit Mining **(10.23)**
--  Research design (sampling and data analysis strategy)** (10.23) **
+-  Research design (sampling and data analysis strategy)   ** (10.23) **
 
 -  Distribute and monitor survey (10.23 – 10.27) 
 -  Data analysis (11.10) 
