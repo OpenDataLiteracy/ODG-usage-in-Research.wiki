@@ -32,7 +32,7 @@
      - in progress: first round would be first authors of papers published in 2017 (262 papers)
 -  Research design (sampling and data analysis strategy)   ** (10.23) **
 
--  Distribute and monitor survey (10.23 – 10.27) 
+-  Revise, distribute and monitor survey (10.23 – 10.27) 
 -  Data analysis (11.10) 
 -  Results documentation (11.17) 
 
