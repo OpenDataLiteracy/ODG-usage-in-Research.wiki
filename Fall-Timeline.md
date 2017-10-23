@@ -2,6 +2,8 @@
 
 -  Preliminary Data Analysis (done)
 -  Deposit cleaned data/code and documents to Github. Create detailed description of data processing procedure **(10.23)**
+
+    -  https://github.com/OpenDataLiteracy/ODG-usage-in-Research/tree/master/iconference-2017 
 -  Create a table describing available data sources and their limitations, provide justifications for our choice of sources. **(10.23)**
 -  Explore Web of Science and PubMed text mining/ citation mining interface **(10.23)**
 -  Brainstorm additional analysis we can do on top of iConference paper **(10.23)**
@@ -33,8 +35,10 @@ ref: http://www.tandfonline.com/doi/abs/10.1080/10580530.2012.716740
 
 ## Interviews: 
 -  Instrument development (complete) 
--  Email invitation draft review **(10.23)**
+-  Email invitation draft review  **(10.23)**
+    - https://docs.google.com/document/d/1GFAf7a4ayVEqSCKB65SB7yQLQ0PlP7ci3cxn8JWgnHg/edit 
 -  Revise interview instrument **(10.23)**
+     - https://docs.google.com/document/d/17ckUPHKYWv8eKbJQ6ofm9PQKwJ4o_RdM4T5bNraqAVw/edit  
 
 -  Transcription and preliminary analysis of the first interview (10.27) 
 -  Instrument revision and sampling strategy (10.27) 
