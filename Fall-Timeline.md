@@ -31,6 +31,8 @@
 -  Compile a list of potential participants from Lit Mining **(10.23)**
      - in progress: first round would be first authors of papers published in 2017 (262 papers)
 -  Research design (sampling and data analysis strategy)   ** (10.23) **
+     - UW faculty, which departments?
+
 
 -  Revise, distribute and monitor survey (10.23 – 10.27) 
 -  Data analysis (11.10) 
