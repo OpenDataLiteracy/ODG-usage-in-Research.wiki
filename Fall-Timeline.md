@@ -5,7 +5,7 @@
 -  Create a table describing available data sources and their limitations, provide justifications for our choice of sources. **(10.23)**
 -  Explore Web of Science and PubMed text mining/ citation mining interface **(10.23)**
 -  Brainstorm additional analysis we can do on top of iConference paper **(10.23)**
-        How much impact has OGD made through advancing academic research?
+      -  How much impact has OGD made through advancing academic research?
   Citation counts - justify the use of citation counts / journal impact factors as a proximate measure of impact.
 
 
