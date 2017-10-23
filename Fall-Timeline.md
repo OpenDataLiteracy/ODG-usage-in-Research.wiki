@@ -23,10 +23,10 @@
 -  Revise instrument based on pilot  **(10.23) **
 
    - survey link: https://docs.google.com/forms/d/1j0HrBQZKJvPTRkXLlVijf_8-oXbrIWlcTKRDlRwK-tk/viewform?ts=599219d4&edit_requested=true 
-    - 
+    - pilot results, revisions and notes:  https://docs.google.com/document/d/1M2tuZewHmNHWBb7vF2B2_6FQnaFe4rom_7HwHISSD7A/edit 
 
-ref: https://www.europeandataportal.eu/sites/default/files/edp_analytical_report_n5_-_barriers_in_open_data.pdf   
-ref: http://www.tandfonline.com/doi/abs/10.1080/10580530.2012.716740  
+   - ref: https://www.europeandataportal.eu/sites/default/files/edp_analytical_report_n5_-_barriers_in_open_data.pdf   
+    - ref: http://www.tandfonline.com/doi/abs/10.1080/10580530.2012.716740  
   
 -  Compile a list of potential participants from Lit Mining **(10.23)**
 -  Research design (sampling and data analysis strategy)   ** (10.23) **
