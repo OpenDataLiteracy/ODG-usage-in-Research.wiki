@@ -5,6 +5,23 @@
 
     -  https://github.com/OpenDataLiteracy/ODG-usage-in-Research/tree/master/iconference-2017 
 -  Create a table describing available data sources and their limitations, provide justifications for our choice of sources. **(10.23)**
+
+| Full Text      | References | API | Bulk download | note |                                                              |
+|----------------|------------|-----|---------------|------|--------------------------------------------------------------|
+| Web of Science | N          | N   | N             |      |                                                              |
+| Europe PMC     | Y          | Y   | Y             | Y    | https://github.com/ropensci/europepmc                        |
+| Scopus         | N          | Y   |               | Y    |                                                              |
+| Springer       | Y          | N   |               | Y    |                                                              |
+| ACM            | Y          | N   |               | Y    |                                                              |
+| IEEE           | Y          | N   |               | Y    |                                                              |
+| Science        |            |     |               |      |                                                              |
+| Direct         |            |     |               |      | https://www.elsevier.com/solutions/sciencedirect/support/api |
+| JSTOR          | Y          | N   | Y             | N    |                                                              |
+| Wiley          | Y          | Y   | ?             | N    | http://olabout.wiley.com/WileyCDA/Section/id-826542.html     |
+| PubMed         | Y          | Y   | ?             | Y    | https://www.ncbi.nlm.nih.gov/pmc/tools/get-full-text/        |
+
+
+
 -  Explore Web of Science and PubMed text mining/ citation mining interface **(10.23)**
 -  Brainstorm additional analysis we can do on top of iConference paper **(10.23)**
       -  More descriptive analysis: author affiliations, keywords
