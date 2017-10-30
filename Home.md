@@ -4,19 +4,19 @@ The purpose of this study is to understand how Open Government Data (OGD) is bei
 **Literature mining** can give us a holistic view of current landscape of OGD use in academia. Through literature mining, we aim to answer the following research questions:
 
 -	What fields of academic research are using OGD?
--	Where are the authors who use OGD in their research?
+-	Where are the authors who use OGD in their research?  (maybe, since sampling will have selection bias.)
 -	What types (themes/ sources) of OGD do researchers use?
 -	What purposes do OGD serve in academic research?
 -	How much impact has OGD made through advancing academic research?
 
-**Online survey** supports literature mining by exploring a subset of research questions answered by literature review from users’ side. The population of this study is researchers working in Universities and research centers. Through online survey, we aim to answer:
+**Online survey** supports literature mining by exploring a subset of research questions answered by literature review from users’ side. The population of this study is researchers working in Universities and research centers all over the world. Through online survey, we aim to answer:
 -	What fields of academic research are using OGD?
 -	Where are the authors who use OGD in their research?
 -	What types (themes/ formats/ sources) of OGD do researchers use?
 -	What purposes do OGD serve in academic research?
 
 **Online survey** also complements literature mining by getting at researchers’ researchers awareness of, intentions to use, and challenges of use OGD.
--	How researchers grow aware of OGD?
+-	How do researchers grow aware of OGD?
 -	What challenges do researchers encounter when using OGD in their research?
 -	What are the factors influencing researchers’ decision to use OGD in research? 
 -	What are the ways to improve OGD use in research?
@@ -24,7 +24,7 @@ The purpose of this study is to understand how Open Government Data (OGD) is bei
 **Interviews** complements online survey and literature mining providing detailed and in-depth data regarding the types of OGD researchers use, the purposes of OGD in research, challenges and expectations researchers have on OGD, and factors influencing researchers’ intensions to use OGD: 
 -	What types (themes/ formats/ sources) of OGD do researchers use?
 -	What purposes do OGD serve in academic research?
--	How researchers grow aware of OGD?
+-	How do researchers grow aware of OGD?
 -	What challenges do researchers encounter when using OGD in their research?
 -	What are the integration challenges, if any, researchers encounter in their OGD use?
 -	What expectations researchers bring to the use of OGD in their research? 
