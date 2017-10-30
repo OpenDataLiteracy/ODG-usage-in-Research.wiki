@@ -15,11 +15,14 @@ The purpose of this study is to understand how Open Government Data (OGD) is bei
 -	What types (themes/ formats/ sources) of OGD do researchers use?
 -	What purposes do OGD serve in academic research?
 
-**Online survey** also complements literature mining by getting at researchers’ researchers awareness of, intentions to use, and challenges of use OGD.
+**Online survey** complements literature mining by getting at researchers’ researchers awareness of, intentions to use, and challenges of use OGD.
 -	How do researchers grow aware of OGD?
 -	What challenges do researchers encounter when using OGD in their research?
 -	What are the factors influencing researchers’ decision to use OGD in research? 
 -	What are the ways to improve OGD use in research?
+
+**Online survey** also captures respondents who do not use OGD and reveals the reasons why they do not use OGD in their research. 
+-	What are the factors influencing researchers’ decision to not use OGD in research? 
 
 **Interviews** complements online survey and literature mining providing detailed and in-depth data regarding the types of OGD researchers use, the purposes of OGD in research, challenges and expectations researchers have on OGD, and factors influencing researchers’ intensions to use OGD: 
 -	What types (themes/ formats/ sources) of OGD do researchers use?
